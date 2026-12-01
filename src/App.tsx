@@ -9,7 +9,7 @@ import { NewsSection } from './sections/NewsSection';
 import { ProductsSection } from './sections/ProductsSection';
 import { ReachSection } from './sections/ReachSection';
 
-const OFFICIAL_ASIR_LOGIN_URL = 'http://localhost:4000/acceso.html?from=landing';
+const OFFICIAL_ASIR_LOGIN_URL = 'https://campoproyecto-production.up.railway.app?from=landing';
 
 export function App() {
   const [activeTab, setActiveTab] = useState<TabId>('home');

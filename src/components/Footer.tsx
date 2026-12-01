@@ -7,9 +7,9 @@ interface FooterProps {
   onOpenAsirIoLogin?: () => void;
 }
 
-const ASIR_LOGIN_URL = 'http://localhost:4000/acceso.html?from=landing';
+const ASIR_LOGIN_URL = 'https://campoproyecto-production.up.railway.app?from=landing';
 // Reemplaza por la URL real de inicio de sesión de ASIR IO cuando la tengas
-const ASIR_IO_LOGIN_URL = 'http://localhost:5173/acceso.html?from=landing';
+const ASIR_IO_LOGIN_URL = 'https://ioproyecto-production.up.railway.app?from=landing';
 
 export function Footer({
   onSelectTab,
